@@ -1,0 +1,7 @@
+dist/data/
+data/
+*.log
+*.bak
+.vs/
+obj/
+bin/
